@@ -1,6 +1,8 @@
 ---
 title: How to Use AI Features in GitKraken CLI
-description: Use GitKraken CLI to write commit messages, turn messy changes into clean commits, resolve merge conflicts, explain branches, and create pull requests with AI, using GitKraken AI or your own AI provider.
+description: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
 product: "GitKraken CLI"
 feature: "AI Features"
 content_type: "how-to"
@@ -20,13 +22,14 @@ custom_fields:
     nav_order: 30
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-GitKraken CLI brings AI help to the parts of Git that slow you down. You can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
+With GitKraken CLI, you can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
 
-This page shows you how to use each AI feature, choose a model, and use your own AI provider. For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
+For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
 
 ## Requirements
 

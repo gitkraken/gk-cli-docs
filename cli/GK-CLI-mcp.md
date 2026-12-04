@@ -1,6 +1,8 @@
 ---
 title: How to Use GitKraken CLI with AI Coding Agents
-description: Give Claude Code, Cursor, GitHub Copilot, Codex, and other AI coding agents GitKraken tools with GitKraken CLI by installing the GitKraken MCP server and GitKraken agent skills.
+description: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
+post_date: "2025-05-27 15:05:50"
+post_excerpt: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
 product: "GitKraken CLI"
 feature: "AI Coding Agents and MCP"
 content_type: "how-to"
@@ -14,16 +16,18 @@ llms_include: true
 tags: [mcp, mcp-server, ai-agents, agent-skills, read-only, install, uninstall]
 taxonomy:
     category: cli
+custom_fields:
+    rank_math_description: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-AI coding agents work better when they can see your pull requests and issues and use Git safely. GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
+GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
 
 - **The GitKraken MCP server** gives your agent tools for Git, pull requests, and issues across your connected providers. For example, you can ask your agent "What issues are assigned to me?" or "Create a pull request for this branch."
 - **GitKraken agent skills** teach your agent how to use GitKraken CLI, including its AI commit composer and AI conflict resolution.
 
-This page shows you how to install both, check what's installed, and remove them. If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
+If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
 ## Requirements
 

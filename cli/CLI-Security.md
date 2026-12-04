@@ -1,6 +1,8 @@
 ---
 title: GitKraken CLI Security and Data Storage Information
-description: Review what GitKraken CLI cloud-connected features store, how data is encrypted in transit and at rest, what stays on your computer, and how to turn off telemetry.
+description: "GitKraken CLI cloud services encrypt the data they store in transit and at rest, while AI agent session data stays on your computer."
+post_date: "2023-11-21 23:13:56"
+post_excerpt: "GitKraken CLI cloud services encrypt the data they store in transit and at rest, while AI agent session data stays on your computer."
 product: "GitKraken CLI"
 feature: "Security Information"
 content_type: "security"
@@ -20,11 +22,12 @@ custom_fields:
     nav_order: 90
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitKraken CLI cloud services encrypt the data they store in transit and at rest, while AI agent session data stays on your computer."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-This page explains what data GitKraken CLI cloud services store, how GitKraken encrypts that data in transit and at rest, and where GitKraken hosts it. It also covers what GitKraken CLI keeps only on your computer and how to turn off telemetry. Use this page if you're a developer, admin, or security reviewer evaluating GitKraken CLI.
+GitKraken CLI cloud services store data that GitKraken encrypts in transit with TLS and at rest with AES-256. Some GitKraken CLI data, such as AI agent session data, never leaves your computer.
 
 ## Requirements and scope
 
@@ -51,7 +54,7 @@ The following table lists each GitKraken cloud service, the data it stores, and 
 
 Some GitKraken CLI data never leaves your computer:
 
-- **AI agent session data:** when you install AI hooks for an agent such as Claude Code, GitKraken CLI saves each agent session in a local cache on your computer. It passes session updates only to GitKraken apps, such as GitKraken Desktop, GitLens, and Kepler, running on the same computer. Session data can include your prompts, the tools the agent uses and their arguments, and the files the agent changes. GitKraken CLI removes ended sessions from the cache after 30 days.
+- **AI agent session data:** when you install AI hooks for an agent such as Claude Code, GitKraken CLI saves each agent session in a local cache on your computer. It passes session updates only to GitKraken apps, such as GitKraken Desktop, GitLens, and Kepler by GitKraken, running on the same computer. Session data can include your prompts, the tools the agent uses and their arguments, and the files the agent changes. GitKraken CLI removes ended sessions from the cache after 30 days.
 - **Saved AI plans:** when you save a plan from `gk ai compose` or `gk ai resolve` to a file, the file can contain source code. On macOS and Linux, GitKraken CLI creates it so only your user account can read it. Delete these files when you no longer need them.
 
 ## Where AI requests go

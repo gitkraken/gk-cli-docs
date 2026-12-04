@@ -1,6 +1,8 @@
 ---
 title: How to Track Pull Requests and Issues in GitKraken CLI
-description: List your pull requests and issues from GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Linear, and Trello in your terminal with GitKraken CLI, then view, filter, and assign them.
+description: "GitKraken CLI lists your pull requests and issues from every connected provider in your terminal, so you can filter them and view or assign issues."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "GitKraken CLI lists your pull requests and issues from every connected provider in your terminal, so you can filter them and view or assign issues."
 product: "GitKraken CLI"
 feature: "Pull Requests and Issues"
 content_type: "how-to"
@@ -20,13 +22,14 @@ custom_fields:
     nav_order: 40
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitKraken CLI lists your pull requests and issues from every connected provider in your terminal, so you can filter them and view or assign issues."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
 With GitKraken CLI, you can check the pull requests waiting on you and the issues assigned to you without opening a browser. One command can show work from every provider you've connected, such as your GitHub pull requests and your Jira tickets together. If you use Launchpad in GitLens or GitKraken Desktop, this gives you a similar view in your terminal.
 
-This page shows you how to list, filter, view, and assign pull requests and issues. For every flag, see the [`gk pr`](https://gitkraken.github.io/gk-cli/docs/gk_pr.html) and [`gk issue`](https://gitkraken.github.io/gk-cli/docs/gk_issue.html) command references.
+For every flag, see the [`gk pr`](https://gitkraken.github.io/gk-cli/docs/gk_pr.html) and [`gk issue`](https://gitkraken.github.io/gk-cli/docs/gk_issue.html) command references.
 
 ## Requirements
 

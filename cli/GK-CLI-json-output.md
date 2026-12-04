@@ -1,6 +1,8 @@
 ---
 title: How to Script GitKraken CLI with JSON Output
 description: Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions.
+post_date: "2026-10-07 16:21:22"
+post_excerpt: "Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions."
 product: "GitKraken CLI"
 feature: "JSON Output and Scripting"
 content_type: "how-to"
@@ -20,13 +22,12 @@ custom_fields:
     nav_order: 70
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
 GitKraken CLI can print machine-readable JSON, so you can use it in shell scripts, CI jobs, and AI agent workflows. For example, you can post your open pull requests to a team channel each morning, or let an agent read your assigned issues without parsing text tables.
-
-This page explains how JSON output, errors, and exit codes work so your scripts can rely on them.
 
 ## Requirements
 
