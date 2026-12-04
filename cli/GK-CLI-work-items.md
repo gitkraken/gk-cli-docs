@@ -1,6 +1,8 @@
 ---
 title: How to Manage Work Items in GitKraken CLI
 description: Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI.
+post_date: "2025-05-09 17:21:46"
+post_excerpt: "Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI."
 product: "GitKraken CLI"
 feature: "Work Items"
 content_type: "how-to"
@@ -20,6 +22,7 @@ custom_fields:
     nav_order: 80
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI."
 ---
 
 <kbd>Last updated: October 2026</kbd>
@@ -60,7 +63,7 @@ Use `gk work` when one issue, bug fix, or feature spans multiple repositories in
 
 ## How to Start a GitKraken CLI Work Item Quickly
 
-Follow these steps for the shortest path through a multi-repository task. The next section explains each command in detail.
+Follow these steps for the shortest path through a multi-repository task.
 
 1. Start a new work item:
    ```

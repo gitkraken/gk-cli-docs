@@ -1,6 +1,8 @@
 ---
 title: How GitKraken CLI Works with GitLens and GitKraken Desktop
-description: Learn how GitLens and GitKraken Desktop use GitKraken CLI behind the scenes to run the GitKraken MCP server and show live AI agent sessions, and how to check or turn off each connection.
+description: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
 product: "GitKraken CLI"
 feature: "GitLens and GitKraken Desktop Integration"
 content_type: "how-to"
@@ -20,11 +22,12 @@ custom_fields:
     nav_order: 20
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler ADE by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing. This page explains what you see in each product, what `gk` does behind the scenes, and how to check or turn off each connection.
+If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing.
 
 GitLens runs in VS Code, Cursor, Windsurf, Trae, and Kiro. Everything on this page about GitLens applies to all of these editors.
 

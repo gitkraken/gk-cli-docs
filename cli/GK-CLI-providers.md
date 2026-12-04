@@ -1,6 +1,8 @@
 ---
 title: How to Connect Providers in GitKraken CLI
-description: Connect GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Linear, Trello, and self-hosted instances to GitKraken CLI, sync integrations from your GitKraken account, and manage more than one account per provider.
+description: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
 product: "GitKraken CLI"
 feature: "Providers and Integrations"
 content_type: "how-to"
@@ -20,13 +22,14 @@ custom_fields:
     nav_order: 50
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or gitkraken.dev, you can reuse them in the CLI with one command.
+GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or GitKraken.dev, you can reuse them in GitKraken CLI with one command.
 
-This page shows you how to sync, add, and manage provider connections, including self-hosted instances and more than one account per provider. For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
+For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
 
 ## Requirements
 
