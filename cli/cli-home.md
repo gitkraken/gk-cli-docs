@@ -1,6 +1,8 @@
 ---
 title: How to Install and Set Up GitKraken CLI
 description: Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers.
+post_date: "2023-10-04 23:21:20"
+post_excerpt: "Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers."
 product: "GitKraken CLI"
 feature: "CLI Setup and Getting Started"
 content_type: "install"
@@ -20,15 +22,14 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
 GitKraken CLI (`gk`) brings GitKraken to your terminal. You can write commits with AI, untangle messy changes into clean commits, resolve merge conflicts, and see your pull requests and issues without opening a browser. It also gives AI coding agents such as Claude Code, Cursor, and GitHub Copilot access to GitKraken tools.
 
-If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler ADE by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
-
-This page shows you how to install `gk`, sign in, and connect your accounts on macOS, Windows, or Linux.
+If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
 ---
 
@@ -62,7 +63,7 @@ The following table compares the ways to install GitKraken CLI:
 
 ## Quick Start
 
-Follow these steps for the shortest path to a working setup. The sections later on this page explain each step in detail.
+Follow these steps for the shortest path to a working setup.
 
 1. Install `gk` with your package manager (Homebrew, Winget, Snap, or npm), or download a binary from the [releases page](https://github.com/gitkraken/gk-cli/releases/latest).
 2. Sign in to your GitKraken account:

@@ -2,7 +2,7 @@
 
 > GitKraken CLI (`gk`) brings GitKraken to your terminal: AI commits, commit composing, AI conflict resolution, pull requests and issues across providers, and GitKraken tools for AI coding agents. GitLens and GitKraken Desktop also use it behind the scenes. Available on macOS, Windows, Linux, and Unix systems.
 
-Generated: 2026-12-02
+Generated: 2026-12-04
 
 ---
 
@@ -15,9 +15,7 @@ Last updated: October 2026
 
 GitKraken CLI (`gk`) brings GitKraken to your terminal. You can write commits with AI, untangle messy changes into clean commits, resolve merge conflicts, and see your pull requests and issues without opening a browser. It also gives AI coding agents such as Claude Code, Cursor, and GitHub Copilot access to GitKraken tools.
 
-If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler ADE by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
-
-This page shows you how to install `gk`, sign in, and connect your accounts on macOS, Windows, or Linux.
+If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
 ---
 
@@ -48,7 +46,7 @@ The following table compares the ways to install GitKraken CLI:
 
 ## Quick Start
 
-Follow these steps for the shortest path to a working setup. The sections later on this page explain each step in detail.
+Follow these steps for the shortest path to a working setup.
 
 1. Install `gk` with your package manager (Homebrew, Winget, Snap, or npm), or download a binary from the [releases page](https://github.com/gitkraken/gk-cli/releases/latest).
 2. Sign in to your GitKraken account:
@@ -303,11 +301,11 @@ To see which agents have hooks installed, run `gk agents list`. Hooks are also a
 ## How GitKraken CLI Works with GitLens and GitKraken Desktop
 
 URL: https://help.gitkraken.com/cli/gk-cli-gitlens-and-gitkraken-desktop/
-Description: Learn how GitLens and GitKraken Desktop use GitKraken CLI behind the scenes to run the GitKraken MCP server and show live AI agent sessions, and how to check or turn off each connection.
+Description: GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions.
 
 Last updated: October 2026
 
-If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler ADE by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing. This page explains what you see in each product, what `gk` does behind the scenes, and how to check or turn off each connection.
+If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing.
 
 GitLens runs in VS Code, Cursor, Windsurf, Trae, and Kiro. Everything on this page about GitLens applies to all of these editors.
 
@@ -421,13 +419,13 @@ To find the names to use, run `gk mcp install --list`. For every option, see the
 ## How to Use AI Features in GitKraken CLI
 
 URL: https://help.gitkraken.com/cli/gk-cli-ai-features/
-Description: Use GitKraken CLI to write commit messages, turn messy changes into clean commits, resolve merge conflicts, explain branches, and create pull requests with AI, using GitKraken AI or your own AI provider.
+Description: With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests.
 
 Last updated: October 2026
 
-GitKraken CLI brings AI help to the parts of Git that slow you down. You can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
+With GitKraken CLI, you can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
 
-This page shows you how to use each AI feature, choose a model, and use your own AI provider. For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
+For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
 
 ## Requirements
 
@@ -620,13 +618,13 @@ To keep working while you wait, you can switch to your own AI provider.
 ## How to Track Pull Requests and Issues in GitKraken CLI
 
 URL: https://help.gitkraken.com/cli/gk-cli-pull-requests-and-issues/
-Description: List your pull requests and issues from GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Linear, and Trello in your terminal with GitKraken CLI, then view, filter, and assign them.
+Description: GitKraken CLI lists your pull requests and issues from every connected provider in your terminal, so you can filter them and view or assign issues.
 
 Last updated: October 2026
 
 With GitKraken CLI, you can check the pull requests waiting on you and the issues assigned to you without opening a browser. One command can show work from every provider you've connected, such as your GitHub pull requests and your Jira tickets together. If you use Launchpad in GitLens or GitKraken Desktop, this gives you a similar view in your terminal.
 
-This page shows you how to list, filter, view, and assign pull requests and issues. For every flag, see the [`gk pr`](https://gitkraken.github.io/gk-cli/docs/gk_pr.html) and [`gk issue`](https://gitkraken.github.io/gk-cli/docs/gk_issue.html) command references.
+For every flag, see the [`gk pr`](https://gitkraken.github.io/gk-cli/docs/gk_pr.html) and [`gk issue`](https://gitkraken.github.io/gk-cli/docs/gk_issue.html) command references.
 
 ## Requirements
 
@@ -741,13 +739,13 @@ To use these lists in scripts, add `--json`. To learn more, see [How to Script G
 ## How to Connect Providers in GitKraken CLI
 
 URL: https://help.gitkraken.com/cli/gk-cli-providers/
-Description: Connect GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Linear, Trello, and self-hosted instances to GitKraken CLI, sync integrations from your GitKraken account, and manage more than one account per provider.
+Description: Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly.
 
 Last updated: October 2026
 
-GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or gitkraken.dev, you can reuse them in the CLI with one command.
+GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or GitKraken.dev, you can reuse them in GitKraken CLI with one command.
 
-This page shows you how to sync, add, and manage provider connections, including self-hosted instances and more than one account per provider. For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
+For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
 
 ## Requirements
 
@@ -883,8 +881,6 @@ Description: Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with 
 Last updated: October 2026
 
 GitKraken CLI can print machine-readable JSON, so you can use it in shell scripts, CI jobs, and AI agent workflows. For example, you can post your open pull requests to a team channel each morning, or let an agent read your assigned issues without parsing text tables.
-
-This page explains how JSON output, errors, and exit codes work so your scripts can rely on them.
 
 ## Requirements
 
@@ -1022,7 +1018,7 @@ Use `gk work` when one issue, bug fix, or feature spans multiple repositories in
 
 ## How to Start a GitKraken CLI Work Item Quickly
 
-Follow these steps for the shortest path through a multi-repository task. The next section explains each command in detail.
+Follow these steps for the shortest path through a multi-repository task.
 
 1. Start a new work item:
    ```
@@ -1112,11 +1108,11 @@ GitKraken CLI asks whether to delete or keep your local changes, then removes th
 ## GitKraken CLI Security and Data Storage Information
 
 URL: https://help.gitkraken.com/cli/cli-security/
-Description: Review what GitKraken CLI cloud-connected features store, how data is encrypted in transit and at rest, what stays on your computer, and how to turn off telemetry.
+Description: GitKraken CLI cloud services encrypt the data they store in transit and at rest, while AI agent session data stays on your computer.
 
 Last updated: October 2026
 
-This page explains what data GitKraken CLI cloud services store, how GitKraken encrypts that data in transit and at rest, and where GitKraken hosts it. It also covers what GitKraken CLI keeps only on your computer and how to turn off telemetry. Use this page if you're a developer, admin, or security reviewer evaluating GitKraken CLI.
+GitKraken CLI cloud services store data that GitKraken encrypts in transit with TLS and at rest with AES-256. Some GitKraken CLI data, such as AI agent session data, never leaves your computer.
 
 ## Requirements and scope
 
@@ -1143,7 +1139,7 @@ The following table lists each GitKraken cloud service, the data it stores, and 
 
 Some GitKraken CLI data never leaves your computer:
 
-- **AI agent session data:** when you install AI hooks for an agent such as Claude Code, GitKraken CLI saves each agent session in a local cache on your computer. It passes session updates only to GitKraken apps, such as GitKraken Desktop, GitLens, and Kepler, running on the same computer. Session data can include your prompts, the tools the agent uses and their arguments, and the files the agent changes. GitKraken CLI removes ended sessions from the cache after 30 days.
+- **AI agent session data:** when you install AI hooks for an agent such as Claude Code, GitKraken CLI saves each agent session in a local cache on your computer. It passes session updates only to GitKraken apps, such as GitKraken Desktop, GitLens, and Kepler by GitKraken, running on the same computer. Session data can include your prompts, the tools the agent uses and their arguments, and the files the agent changes. GitKraken CLI removes ended sessions from the cache after 30 days.
 - **Saved AI plans:** when you save a plan from `gk ai compose` or `gk ai resolve` to a file, the file can contain source code. On macOS and Linux, GitKraken CLI creates it so only your user account can read it. Delete these files when you no longer need them.
 
 ## Where AI requests go
@@ -1166,11 +1162,11 @@ GitKraken CLI sends usage telemetry and error reports to GitKraken to help impro
 ## GitKraken CLI Support Terms and Conditions
 
 URL: https://help.gitkraken.com/cli/cli-terms-and-conditions/
-Description: Learn how to contact GitKraken CLI support, which plans include guaranteed response times, and how release support and end-of-life are handled.
+Description: GitKraken CLI support terms set the support hours, the response time for each plan, and how long GitKraken supports each major release.
 
 Last updated: October 2026
 
-GitKraken CLI support terms and conditions explain how to contact support, which plans include guaranteed response times, and how release support and end-of-life are handled. This reference is for GitKraken CLI customers who need support-hour, response-time, and lifecycle details.
+GitKraken CLI support terms and conditions explain how to contact support, which plans include guaranteed response times, and how release support and end-of-life are handled.
 
 You can always reach out to us using [Contact support](https://help.gitkraken.com/cli/cli-contact-support/?product_s_=GitKraken%20CLI).
 
@@ -1231,16 +1227,16 @@ Visit the [EULA](https://www.gitkraken.com/eula) and [Privacy Policy](https://ww
 ## How to Use GitKraken CLI with AI Coding Agents
 
 URL: https://help.gitkraken.com/cli/gk-cli-mcp/
-Description: Give Claude Code, Cursor, GitHub Copilot, Codex, and other AI coding agents GitKraken tools with GitKraken CLI by installing the GitKraken MCP server and GitKraken agent skills.
+Description: Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI.
 
 Last updated: October 2026
 
-AI coding agents work better when they can see your pull requests and issues and use Git safely. GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
+GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
 
 - **The GitKraken MCP server** gives your agent tools for Git, pull requests, and issues across your connected providers. For example, you can ask your agent "What issues are assigned to me?" or "Create a pull request for this branch."
 - **GitKraken agent skills** teach your agent how to use GitKraken CLI, including its AI commit composer and AI conflict resolution.
 
-This page shows you how to install both, check what's installed, and remove them. If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
+If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
 ## Requirements
 
