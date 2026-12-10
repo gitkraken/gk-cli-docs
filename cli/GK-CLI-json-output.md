@@ -1,6 +1,8 @@
 ---
 title: How to Script GitKraken CLI with JSON Output
 description: Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions.
+post_date: "2026-10-07 16:21:22"
+post_excerpt: "Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions."
 product: "GitKraken CLI"
 feature: "JSON Output and Scripting"
 content_type: "how-to"
@@ -8,15 +10,24 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: []
+llms_include: true
+tags: [json, scripting, ci, exit-codes, errors, dry-run, sessions, ai-agents]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "gk-cli-json-output"
+    nav_label: "How to Script GitKraken CLI with JSON Output"
+    nav_order: 70
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Use GitKraken CLI in scripts, CI jobs, and AI agent workflows with JSON output, field filtering, structured errors, retry-aware exit codes, and named sessions."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
 GitKraken CLI can print machine-readable JSON, so you can use it in shell scripts, CI jobs, and AI agent workflows. For example, you can post your open pull requests to a team channel each morning, or let an agent read your assigned issues without parsing text tables.
-
-This page explains how JSON output, errors, and exit codes work so your scripts can rely on them.
 
 ## Requirements
 
@@ -108,12 +119,3 @@ gk pr list --all --json --session ci
 ```
 
 To turn off telemetry in scripts and CI, see [GitKraken CLI Security and Data Storage Information](https://help.gitkraken.com/cli/CLI-Security/).
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

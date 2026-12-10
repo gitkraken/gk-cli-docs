@@ -1,6 +1,8 @@
 ---
 title: How to Use GitKraken CLI with AI Coding Agents
-description: Give Claude Code, Cursor, GitHub Copilot, Codex, and other AI coding agents GitKraken tools with GitKraken CLI by installing the GitKraken MCP server and GitKraken agent skills.
+description: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
+post_date: "2025-05-27 15:05:50"
+post_excerpt: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
 product: "GitKraken CLI"
 feature: "AI Coding Agents and MCP"
 content_type: "how-to"
@@ -8,18 +10,24 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: [claude-code, claude-desktop, cursor, vscode, copilot, copilot-cli, jetbrains-copilot, codex, windsurf, trae, kiro, zed, opencode, antigravity, augment, grok, pi]
+llms_include: true
+tags: [mcp, mcp-server, ai-agents, agent-skills, read-only, install, uninstall]
 taxonomy:
     category: cli
+custom_fields:
+    rank_math_description: "Give AI coding agents such as Claude Code, Cursor, and Codex access to GitKraken by installing the GitKraken MCP server and agent skills with GitKraken CLI."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-AI coding agents work better when they can see your pull requests and issues and use Git safely. GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
+GitKraken CLI gives agents such as Claude Code, Cursor, GitHub Copilot, and Codex access to GitKraken in two ways:
 
 - **The GitKraken MCP server** gives your agent tools for Git, pull requests, and issues across your connected providers. For example, you can ask your agent "What issues are assigned to me?" or "Create a pull request for this branch."
 - **GitKraken agent skills** teach your agent how to use GitKraken CLI, including its AI commit composer and AI conflict resolution.
 
-This page shows you how to install both, check what's installed, and remove them. If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
+If you use GitLens in VS Code, Cursor, Windsurf, Trae, or Kiro, GitLens can install the GitKraken MCP server for you. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
 ## Requirements
 
@@ -147,12 +155,3 @@ gk ai skill uninstall claude-cli
 > **Note:** As of GitKraken CLI 3.1.75, you can no longer install the GitKraken MCP server in Gemini CLI. To remove an earlier install, run `gk mcp uninstall gemini`.
 
 For every option, see the [`gk mcp`](https://gitkraken.github.io/gk-cli/docs/gk_mcp.html) and [`gk ai skill`](https://gitkraken.github.io/gk-cli/docs/gk_ai_skill.html) command references.
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

@@ -1,6 +1,8 @@
 ---
 title: How to Install and Set Up GitKraken CLI
 description: Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers.
+post_date: "2023-10-04 23:21:20"
+post_excerpt: "Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers."
 product: "GitKraken CLI"
 feature: "CLI Setup and Getting Started"
 content_type: "install"
@@ -8,17 +10,28 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: [github, gitlab, bitbucket, azure-devops, jira, linear, trello, claude-code, cursor, copilot, opencode, codex, copilot-cli, antigravity, pi, augment, grok]
+llms_include: true
+tags: [install, setup, sign-in, organization, providers, homebrew, winget, ai-hooks]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "cli-home"
+    nav_label: "How to Install and Set Up GitKraken CLI"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Install GitKraken CLI on macOS, Windows, or Linux, sign in, set your organization, and connect your Git providers and issue trackers."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
 GitKraken CLI (`gk`) brings GitKraken to your terminal. You can write commits with AI, untangle messy changes into clean commits, resolve merge conflicts, and see your pull requests and issues without opening a browser. It also gives AI coding agents such as Claude Code, Cursor, and GitHub Copilot access to GitKraken tools.
 
-If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler ADE by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
+If you use GitLens or GitKraken Desktop, you may already have `gk` on your machine. GitLens uses it to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions. To learn more, see [How GitKraken CLI Works with GitLens and GitKraken Desktop](https://help.gitkraken.com/cli/GK-CLI-gitlens-and-gitkraken-desktop/).
 
-This page shows you how to install `gk`, sign in, and connect your accounts on macOS, Windows, or Linux.
+---
 
 <figure>
   <img src="/wp-content/uploads/gk_cli_setup_new.png" class="help-center-img img-bordered" alt="GitKraken CLI welcome screen in a terminal after installation." />
@@ -50,7 +63,7 @@ The following table compares the ways to install GitKraken CLI:
 
 ## Quick Start
 
-Follow these steps for the shortest path to a working setup. The sections later on this page explain each step in detail.
+Follow these steps for the shortest path to a working setup.
 
 1. Install `gk` with your package manager (Homebrew, Winget, Snap, or npm), or download a binary from the [releases page](https://github.com/gitkraken/gk-cli/releases/latest).
 2. Sign in to your GitKraken account:
@@ -305,12 +318,3 @@ gk ai hook uninstall opencode
 ```
 
 To see which agents have hooks installed, run `gk agents list`. Hooks are also available for Cursor, Codex, GitHub Copilot CLI, Antigravity, Pi, Augment, and Grok Build.
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

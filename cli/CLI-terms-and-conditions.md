@@ -1,6 +1,8 @@
 ---
 title: GitKraken CLI Support Terms and Conditions
-description: Learn how to contact GitKraken CLI support, which plans include guaranteed response times, and how release support and end-of-life are handled.
+description: "GitKraken CLI support terms set the support hours, the response time for each plan, and how long GitKraken supports each major release."
+post_date: "2025-03-25 21:39:24"
+post_excerpt: "GitKraken CLI support terms set the support hours, the response time for each plan, and how long GitKraken supports each major release."
 product: "GitKraken CLI"
 feature: "Support Terms and Conditions"
 content_type: "reference"
@@ -8,13 +10,24 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [n/a]
+integrations: []
+llms_include: true
+tags: [support, response-times, support-hours, release-support, end-of-life, eula]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "cli-terms-and-conditions"
+    nav_label: "GitKraken CLI Support Terms and Conditions"
+    nav_order: 100
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "GitKraken CLI support terms set the support hours, the response time for each plan, and how long GitKraken supports each major release."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-GitKraken CLI support terms and conditions explain how to contact support, which plans include guaranteed response times, and how release support and end-of-life are handled. This reference is for GitKraken CLI customers who need support-hour, response-time, and lifecycle details.
+GitKraken CLI support terms and conditions explain how to contact support, which plans include guaranteed response times, and how release support and end-of-life are handled.
 
 You can always reach out to us using [Contact support](https://help.gitkraken.com/cli/cli-contact-support/?product_s_=GitKraken%20CLI).
 

@@ -1,6 +1,8 @@
 ---
 title: How GitKraken CLI Works with GitLens and GitKraken Desktop
-description: Learn how GitLens and GitKraken Desktop use GitKraken CLI behind the scenes to run the GitKraken MCP server and show live AI agent sessions, and how to check or turn off each connection.
+description: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
 product: "GitKraken CLI"
 feature: "GitLens and GitKraken Desktop Integration"
 content_type: "how-to"
@@ -8,13 +10,24 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: [vscode, cursor, windsurf, trae, kiro, copilot, claude-code, opencode, codex, copilot-cli, antigravity, pi, augment, grok]
+llms_include: true
+tags: [gitlens, gitkraken-desktop, kepler, mcp, ai-agents, hooks, agent-sessions]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "gk-cli-gitlens-and-gitkraken-desktop"
+    nav_label: "How GitKraken CLI Works with GitLens and GitKraken Desktop"
+    nav_order: 20
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "GitLens uses GitKraken CLI to run the GitKraken MCP server, and GitKraken Desktop, GitLens, and Kepler by GitKraken use it to show live AI agent sessions."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler ADE by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing. This page explains what you see in each product, what `gk` does behind the scenes, and how to check or turn off each connection.
+If you use GitLens or GitKraken Desktop, GitKraken CLI (`gk`) may already be working for you. GitLens uses it to give your AI assistant GitKraken tools. GitKraken Desktop, GitLens, and [Kepler by GitKraken](https://help.gitkraken.com/kepler/kepler-getting-started/) use it to show what your AI coding agents are doing.
 
 GitLens runs in VS Code, Cursor, Windsurf, Trae, and Kiro. Everything on this page about GitLens applies to all of these editors.
 
@@ -126,12 +139,3 @@ gk mcp uninstall cursor
 ```
 
 To find the names to use, run `gk mcp install --list`. For every option, see the [`gk mcp uninstall` command reference](https://gitkraken.github.io/gk-cli/docs/gk_mcp_uninstall.html).
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

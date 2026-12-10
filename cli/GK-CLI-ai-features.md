@@ -1,22 +1,35 @@
 ---
 title: How to Use AI Features in GitKraken CLI
-description: Use GitKraken CLI to write commit messages, turn messy changes into clean commits, resolve merge conflicts, explain branches, and create pull requests with AI, using GitKraken AI or your own AI provider.
+description: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
 product: "GitKraken CLI"
 feature: "AI Features"
 content_type: "how-to"
 audience: "all"
-plan_required: "all"
+plan_required: "Pro"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: [openai, anthropic, openrouter, ollama]
+llms_include: true
+tags: [ai, commit-messages, compose, merge-conflicts, changelog, pull-requests, ai-providers, ai-credits]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "gk-cli-ai-features"
+    nav_label: "How to Use AI Features in GitKraken CLI"
+    nav_order: 30
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "With GitKraken CLI, use GitKraken AI or your own provider to write commit messages, compose clean commits, resolve merge conflicts, and create pull requests."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-GitKraken CLI brings AI help to the parts of Git that slow you down. You can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
+With GitKraken CLI, you can write a commit message from your staged changes, split a pile of unrelated edits into clean commits, resolve merge conflicts, and draft a pull request, all without leaving your terminal. Each AI command shows you the result before it changes anything, so you stay in control.
 
-This page shows you how to use each AI feature, choose a model, and use your own AI provider. For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
+For every flag, see the [`gk ai` command reference](https://gitkraken.github.io/gk-cli/docs/gk_ai.html).
 
 ## Requirements
 
@@ -207,12 +220,3 @@ When your organization runs out of GitKraken AI credits, AI commands stop and sh
 - **If you're an organization member,** ask an organization admin to add credits.
 
 To keep working while you wait, you can switch to your own AI provider.
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

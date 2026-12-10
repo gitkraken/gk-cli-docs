@@ -1,6 +1,8 @@
 ---
 title: How to Connect Providers in GitKraken CLI
-description: Connect GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Linear, Trello, and self-hosted instances to GitKraken CLI, sync integrations from your GitKraken account, and manage more than one account per provider.
+description: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
+post_date: "2026-10-07 16:21:21"
+post_excerpt: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
 product: "GitKraken CLI"
 feature: "Providers and Integrations"
 content_type: "how-to"
@@ -8,15 +10,26 @@ audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, jira, jira-data-center, linear, trello]
+llms_include: true
+tags: [providers, integrations, sync, personal-access-token, self-hosted, multiple-accounts]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "gk-cli-providers"
+    nav_label: "How to Connect Providers in GitKraken CLI"
+    nav_order: 50
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Sync integrations from GitKraken Desktop, GitLens, or GitKraken.dev to GitKraken CLI, or connect GitHub, Jira, and self-hosted providers directly."
 ---
 
 <kbd>Last updated: October 2026</kbd>
 
-GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or gitkraken.dev, you can reuse them in the CLI with one command.
+GitKraken CLI uses your provider connections to list pull requests and issues, open pull requests, and give AI coding agents access to your work. If you already connected GitHub, Jira, or other integrations in GitKraken Desktop, GitLens, or GitKraken.dev, you can reuse them in GitKraken CLI with one command.
 
-This page shows you how to sync, add, and manage provider connections, including self-hosted instances and more than one account per provider. For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
+For every flag, see the [`gk provider` command reference](https://gitkraken.github.io/gk-cli/docs/gk_provider.html).
 
 ## Requirements
 
@@ -143,12 +156,3 @@ gk provider remove github
 To remove one connection only, add `--connection <TOKEN_ID>`. To skip the confirmation prompt, add `--force`.
 
 > **Note:** As of GitKraken CLI 3.1.74, `--yes` is deprecated. Use `--force` instead.
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

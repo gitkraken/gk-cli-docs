@@ -1,15 +1,28 @@
 ---
 title: How to Manage Work Items in GitKraken CLI
 description: Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI.
+post_date: "2025-05-09 17:21:46"
+post_excerpt: "Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI."
 product: "GitKraken CLI"
 feature: "Work Items"
 content_type: "how-to"
 audience: "all"
 plan_required: "all"
-status: "GA"
+status: "deprecated"
 last_verified: "2026-10"
+os_support: [Windows, macOS, Linux]
+integrations: []
+llms_include: true
+tags: [work-items, workspaces, multi-repo, ai-commit, pull-requests, deprecated]
 taxonomy:
     category: cli
+custom_fields:
+    nav_category: "gk-cli-work-items"
+    nav_label: "How to Manage Work Items in GitKraken CLI"
+    nav_order: 80
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Start, review, commit, open pull requests for, and clean up a work item across multiple repositories with the deprecated gk work commands in GitKraken CLI."
 ---
 
 <kbd>Last updated: October 2026</kbd>
@@ -50,7 +63,7 @@ Use `gk work` when one issue, bug fix, or feature spans multiple repositories in
 
 ## How to Start a GitKraken CLI Work Item Quickly
 
-Follow these steps for the shortest path through a multi-repository task. The next section explains each command in detail.
+Follow these steps for the shortest path through a multi-repository task.
 
 1. Start a new work item:
    ```
@@ -143,12 +156,3 @@ gk work end
 ```
 
 GitKraken CLI asks whether to delete or keep your local changes, then removes the work item's temporary resources.
-
-<style>
-pre{position:relative;min-height:3.5em}
-.copy-btn{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:11px;font-family:sans-serif;background:rgba(128,128,128,.15);border:1px solid rgba(128,128,128,.25);border-radius:4px;cursor:pointer;color:#aaa;opacity:0;transition:opacity .15s,background .15s,color .15s;line-height:1.5;z-index:1}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.3);color:#ddd}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.4)}
-</style>
-<script>(function(){function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.textContent='Copy';p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p;cp(el.innerText.replace(/\n$/,'')).then(function(){b.textContent='Copied!';b.classList.add('copied');setTimeout(function(){b.textContent='Copy';b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>
