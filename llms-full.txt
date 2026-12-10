@@ -2,7 +2,7 @@
 
 > GitKraken CLI (`gk`) brings GitKraken to your terminal: AI commits, commit composing, AI conflict resolution, pull requests and issues across providers, and GitKraken tools for AI coding agents. GitLens and GitKraken Desktop also use it behind the scenes. Available on macOS, Windows, Linux, and Unix systems.
 
-Generated: 2026-12-04
+Generated: 2026-12-10
 
 ---
 
